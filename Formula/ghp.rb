@@ -1,26 +1,26 @@
 class Ghp < Formula
   desc "CWD-aware GitHub dashboard CLI/TUI built with Charm"
   homepage "https://github.com/gcg/ghp"
-  version "1.0.1"
+  version "1.0.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/gcg/ghp/releases/download/v1.0.1/ghp_v1.0.1_darwin_arm64.tar.gz"
-      sha256 "020eeb38110f5f8004d0fe9b19544a7ef59a9c74faf5d15e5044e464b152cf7c"
+      url "https://github.com/gcg/ghp/releases/download/v1.0.2/ghp_v1.0.2_darwin_arm64.tar.gz"
+      sha256 "b4ffa4308adb814dfc8ebdc191db6ebc13d886d686d95189e881c02edee19f40"
     else
-      url "https://github.com/gcg/ghp/releases/download/v1.0.1/ghp_v1.0.1_darwin_amd64.tar.gz"
-      sha256 "802cf20e69bcca17b866ec92b2753571ac3dfd3c692a0fdb4897f4ebf384625f"
+      url "https://github.com/gcg/ghp/releases/download/v1.0.2/ghp_v1.0.2_darwin_amd64.tar.gz"
+      sha256 "d209f7789413d74259cc91eebde4112e5dc319eebcf233de24b653f93d88ce3a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/gcg/ghp/releases/download/v1.0.1/ghp_v1.0.1_linux_arm64.tar.gz"
-      sha256 "3dfbf41bdb204e8671c4c2a5e13649b101be45bad637bfe051a32e56f4e567ad"
+      url "https://github.com/gcg/ghp/releases/download/v1.0.2/ghp_v1.0.2_linux_arm64.tar.gz"
+      sha256 "1d3a8b8254d49ab77ed54568515737691e63e5409824b640f231e1b4b35eeb73"
     else
-      url "https://github.com/gcg/ghp/releases/download/v1.0.1/ghp_v1.0.1_linux_amd64.tar.gz"
-      sha256 "1cc9e49da4c206d6fb1e5cf47995c6d00b5f89c1faf966a73ed46e62d0f52a6a"
+      url "https://github.com/gcg/ghp/releases/download/v1.0.2/ghp_v1.0.2_linux_amd64.tar.gz"
+      sha256 "f502b3c8382b30ae89dcdde50448028df8059b0ae8c7a77f4622cc1a0cda29fd"
     end
   end
 
