@@ -1,25 +1,25 @@
 class Promptbook < Formula
   desc "Local, CWD-aware Markdown prompt notebook and todo CLI/TUI for humans and AI agents"
   homepage "https://github.com/gcg/promptbook"
-  version "1.1.11"
+  version "1.1.12"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/gcg/promptbook/releases/download/v1.1.11/promptbook_v1.1.11_darwin_arm64.tar.gz"
-      sha256 "c8cda82a2f3ac5b6b960964867f6201d426334e2ead6c917107675f674364222"
+      url "https://github.com/gcg/promptbook/releases/download/v1.1.12/promptbook_v1.1.12_darwin_arm64.tar.gz"
+      sha256 "6c2aa58462038150871fe451f4ed36a15c52f965bb18c2ef0a6e172f9760563f"
     else
-      url "https://github.com/gcg/promptbook/releases/download/v1.1.11/promptbook_v1.1.11_darwin_amd64.tar.gz"
-      sha256 "05b6fa48a2f5191c2ca45ec83122c338ba8d1701b0385b8f1401567c01bc5629"
+      url "https://github.com/gcg/promptbook/releases/download/v1.1.12/promptbook_v1.1.12_darwin_amd64.tar.gz"
+      sha256 "201361a7395eea770329da1b9929b8731299eec1cdc3ab26e6046c11e50b1d42"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gcg/promptbook/releases/download/v1.1.11/promptbook_v1.1.11_linux_arm64.tar.gz"
-      sha256 "0f8db010a08810a6be9eacf66d74970f9296a59d1847a068a21a74304685ae6c"
+      url "https://github.com/gcg/promptbook/releases/download/v1.1.12/promptbook_v1.1.12_linux_arm64.tar.gz"
+      sha256 "204e1821811cd5113403882c2bee0fefa354efec26f5fcd6248f18b129550ff2"
     else
-      url "https://github.com/gcg/promptbook/releases/download/v1.1.11/promptbook_v1.1.11_linux_amd64.tar.gz"
-      sha256 "49212ecb1a2f369edf5b4f2e75606a0d53a7f2e5f92b2d6c91c849d5cfc5503a"
+      url "https://github.com/gcg/promptbook/releases/download/v1.1.12/promptbook_v1.1.12_linux_amd64.tar.gz"
+      sha256 "9be08a80ce03e4cae6e5d67547c0a20f25d00a5e271297087ca9951ea270ba46"
     end
   end
 
