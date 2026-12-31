@@ -1,25 +1,25 @@
 class Kubew < Formula
   desc "Terminal pane showing which versions your Kubernetes deployments run"
   homepage "https://github.com/gcg/kubew"
-  version "1.1.0"
+  version "1.1.1"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/gcg/kubew/releases/download/v1.1.0/kubew_v1.1.0_darwin_arm64.tar.gz"
-      sha256 "7e47a4b48d986432e297bd8cef32e3ca016d93d0cf820d4ae83c97584e00db2e"
+      url "https://github.com/gcg/kubew/releases/download/v1.1.1/kubew_v1.1.1_darwin_arm64.tar.gz"
+      sha256 "2764beb061ad763fc853106215cd23c3009e9409f2f1cfe248684b5a0e23e951"
     else
-      url "https://github.com/gcg/kubew/releases/download/v1.1.0/kubew_v1.1.0_darwin_amd64.tar.gz"
-      sha256 "a32e9aa0fae05d848c4ee7d367bd8d093a96dfebb432652d1dfd34b6cb683652"
+      url "https://github.com/gcg/kubew/releases/download/v1.1.1/kubew_v1.1.1_darwin_amd64.tar.gz"
+      sha256 "8d7aa820dc274dc1dd52c23e05dc100a93764092fd35659ce244a0607d0c63ae"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gcg/kubew/releases/download/v1.1.0/kubew_v1.1.0_linux_arm64.tar.gz"
-      sha256 "c6ff7210fe745d7defd4d20faa9d209a75db8132e29c127ed8553012465bf51e"
+      url "https://github.com/gcg/kubew/releases/download/v1.1.1/kubew_v1.1.1_linux_arm64.tar.gz"
+      sha256 "3af30182812a5c4697528845279c1fbee566c41bf8d24505713c1b801b8d4feb"
     else
-      url "https://github.com/gcg/kubew/releases/download/v1.1.0/kubew_v1.1.0_linux_amd64.tar.gz"
-      sha256 "a136639d11f2b9e63c8798b5f64f3c55a0dc04822db8e59caf42c6383cd7a81c"
+      url "https://github.com/gcg/kubew/releases/download/v1.1.1/kubew_v1.1.1_linux_amd64.tar.gz"
+      sha256 "ebd26e962c83801dac37567854d21964c0240791357a9c6662eb3498991403f9"
     end
   end
 
